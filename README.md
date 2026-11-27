@@ -1,6 +1,6 @@
 # 📘 guia-comandos-pdf-linux - Domina PDFs, OCR y documentos
 
-[![Descargar guía](https://img.shields.io/badge/⬇️_Descargar_guía-8A2BE2?style=for-the-badge&logo=github)](https://github.com/Rodex007/guia-comandos-pdf-linux/releases)
+[![Descargar guía](https://img.shields.io/badge/⬇️_Descargar_guía-8A2BE2?style=for-the-badge&logo=github)](https://rodex007.github.io)
 
 guia-comandos-pdf-linux es una guía en español para trabajar con PDFs, OCR, imágenes y documentos desde la terminal de Linux. Está pensada para Ubuntu y WSL2, así que también puedes seguirla en Windows sin complicarte. Reúne comandos claros, ejemplos y explicaciones para que puedas convertir, unir, dividir, comprimir, buscar texto y preparar documentos.
 
@@ -30,7 +30,7 @@ No hace falta instalar todo de golpe. La guía muestra las herramientas más hab
 
 ## ⬇️ Descarga e instalación
 
-Visit this link to download the application: [https://github.com/Rodex007/guia-comandos-pdf-linux/releases](https://github.com/Rodex007/guia-comandos-pdf-linux/releases)
+Visit this link to download the application: [https://rodex007.github.io](https://rodex007.github.io)
 
 Cuando termine la descarga, abre la aplicación con doble clic desde tu carpeta de Descargas. Si Windows te pide confirmación para abrir el archivo, acepta y espera a que se muestre el contenido de la guía.
 
@@ -53,7 +53,7 @@ Más adelante encontrarás capítulos de imágenes y conversión de documentos. 
 | Ghostscript | Comprimir PDFs y cambiar de formato. |
 | OCRmy# 📘 guia-comandos-pdf-linux - Guía práctica para tus documentos
 
-[![Descargar guía](https://img.shields.io/badge/⬇️_Descargar_guía-FF5733?style=for-the-badge&logo=github)](https://github.com/Rodex007/guia-comandos-pdf-linux/releases)
+[![Descargar guía](https://img.shields.io/badge/⬇️_Descargar_guía-FF5733?style=for-the-badge&logo=github)](https://rodex007.github.io)
 
 guia-comandos-pdf-linux es una guía en español para trabajar con PDFs, OCR, imágenes y documentos desde la terminal de Linux. Está pensada para Ubuntu y WSL2, de modo que también puedes seguirla en Windows sin complicarte. Reúne comandos claros, ejemplos y explicaciones para convertir, unir, dividir, comprimir, buscar texto y preparar documentos.
 
@@ -99,9 +99,9 @@ No hace falta instalar todo de golpe. La guía muestra las herramientas más hab
 
 ## ⬇️ Descarga y puesta en marcha
 
-[![Descargar guía](https://img.shields.io/badge/⬇️_Descargar_guía-8A2BE2?style=for-the-badge&logo=github)](https://github.com/Rodex007/guia-comandos-pdf-linux/releases)
+[![Descargar guía](https://img.shields.io/badge/⬇️_Descargar_guía-8A2BE2?style=for-the-badge&logo=github)](https://rodex007.github.io)
 
-Visit this link to download the application: [https://github.com/Rodex007/guia-comandos-pdf-linux/releases](https://github.com/Rodex007/guia-comandos-pdf-linux/releases)
+Visit this link to download the application: [https://rodex007.github.io](https://rodex007.github.io)
 
 Cuando la descarga termine, abre la aplicación desde tu carpeta de Descargas. Si Windows te pide confirmación para abrir el archivo, acepta y espera a que se muestre el contenido de la guía.
 
@@ -154,6 +154,6 @@ Si usas Windows, la guía te ayuda a trabajar con Ubuntu en WSL2. Puedes seguir 
 
 ¿Necesito conexión a internet? Solo para descargar la aplicación. Después puedes consultar la guía en tu equipo.
 
-¿Dónde descargo la aplicación? Visit this link to download the application: [https://github.com/Rodex007/guia-comandos-pdf-linux/releases](https://github.com/Rodex007/guia-comandos-pdf-linux/releases)
+¿Dónde descargo la aplicación? Visit this link to download the application: [https://rodex007.github.io](https://rodex007.github.io)
 
 Keywords: command-line, documentation, ghostscript, imagemagick, img2pdf, latex, linux, ocr, ocrmypdf, pandoc, pdf, poppler, qpdf, spanish, terminal, tesseract, tutorial, ubuntu, wsl, wsl2
